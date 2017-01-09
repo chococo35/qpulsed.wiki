@@ -5,6 +5,7 @@ Ce github a été créé le 12 décembre 2016, la première séance après notre
 A cette date, le premier prototype est fini et nous sommes en train de nous organiser, tout en travaillant sur les DSMap (système de fichiers) et les fonctions mathématiques.
 
 
+# Le retour : séance 1
 Le **09/01/2017** : _changements_:
 
 Changement principal : Notes générés au démarrage du niveau, chaque note a sa position calculée et si elle n'est pas dans l'écran, elle n'est pas calculée
@@ -32,3 +33,13 @@ Les DSMap sont transformées en Array: c'est bien plus simple à créer pour sto
 Génerer les notes courtes, longues, lasers
 
 Faire des fonctions mathématiques
+
+## Compte-rendu de séance 
+
+Mathieu et Corentin travaillent sur les fichiers
+
+Alix et Brendan travaillent sur les fonctions maths/le code du jeu
+
+Stéven supervise les deux
+
+Alan dors
