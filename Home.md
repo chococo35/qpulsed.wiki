@@ -3,3 +3,32 @@
 Ce github a été créé le 12 décembre 2016, la première séance après notre première soutenance de projet, où nous avons eu 14/20.
 
 A cette date, le premier prototype est fini et nous sommes en train de nous organiser, tout en travaillant sur les DSMap (système de fichiers) et les fonctions mathématiques.
+
+
+Le **09/01/2017** : _changements_:
+
+Changement principal : Notes générés au démarrage du niveau, chaque note a sa position calculée et si elle n'est pas dans l'écran, elle n'est pas calculée
+
+Il faut une seule fonction pour gérer le placement des notes. On a plus besoin de voir les bpms qui suivent et calculer leur déplacement en fonction
+
+delta_time pour se baser sur les milisecondes plutot que la frame
+
+Les DSMap sont transformées en Array: c'est bien plus simple à créer pour stocker des informations
+
+
+**A faire 👍 **
+
+### Fichiers
+
+1-Les créer
+
+2-Les lire
+
+3-Les analyser
+
+
+### Partie jeu
+
+Génerer les notes courtes, longues, lasers
+
+Faire des fonctions mathématiques
