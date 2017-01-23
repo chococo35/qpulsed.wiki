@@ -42,6 +42,8 @@ Alix et Brendan travaillent sur les fonctions maths/le code du jeu
 
 Stéven supervise les deux
 
+Alan est parti
+
 
 #Voir l'avancement au 23/01/2017 sur la feuille fournie à Mme. Jezequel
 
