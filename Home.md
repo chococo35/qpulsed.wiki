@@ -45,7 +45,53 @@ Stéven supervise les deux
 Alan est parti
 
 
-#Voir l'avancement au 23/01/2017 sur la feuille fournie à Mme. Jezequel
+#Voir l'avancement au 23/01/2017 sur la feuille fournie à Mme. Jezequel : ci dessous
+
+-Ce qui a été fait
+
+->Approche des contrôles Android (tactile, accéléromètre)
+
+->Lecture/génération de fichier de création de niveau (prototype)
+
+->Calcul de position des notes en fonction du temps
+
+->Changement d'approche sur la gestion de l'affichage : tout est basé sur le temps réel (à la microseconde) plutôt que sur la vitesse du jeu
+
+-Nouvelles méthodes d'acquisition
+
+->mise en place d'un GitHub (non utilisé pour le moment)
+
+->chaque Lundi, une réunion est faite pour voir ce qui a été fait, ce qu'il y a à faire puis une répartition des tâches jusqu'à la semaine suivante
+
+-Autres points:
+
+->Alan Commereuc a quitté l'IUT et donc le groupe
+
+->Une partie du temps a été consacrée à l'apprentisage du logiciel
+
+-Prochains objectifs
+
+->S'intéresser aux autres types de notes
+
+->Adapter la génération à ces nouvelles notes
+
+->Commencer à réaliser un menu
+
+-Objectifs plus lointains
+
+->partie jouable(score,vie,contrôle,...)
+
+->proposer un moyen de visualiser et d'installer plusieurs niveaux
+
+->réaliser un didacticiel
+
+->réaliser le prototype d'un éditeur de niveau
+
+-Objectifs probablement non réalisables
+
+->créer un éditeur de niveau fonctionnel respectant le CDC
+
+###
 
 ##Programme du 23/01/2017
 
