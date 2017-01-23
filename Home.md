@@ -46,20 +46,37 @@ Stéven supervise les deux
 #Voir l'avancement au 23/01/2017 sur la feuille fournie à Mme. Jezequel
 
 ##Programme du 23/01/2017
+
 ->Notes longues | Nouvel objet
+
 ->Génération note Gauche/Droite, Longue/Simple, Laser, ... | Mod scripts (faire multi ?)
+
 ->Menu (écran titre, play, crédit,tuto(vide))
+
 avec lancement jeu -> room init -> écran titre avec play et crédit et tuto
 
+
 Explication fichiers
+
 lecture ligne par ligne, exemple : 
+
 BPM //bpm à 140
+
 140
+
 32001 //à ce temps ci
+
 0001 //il y aura une note simple gauche
+
 35001
+
 0001
+
 BPM
+
 280
+
 56000
+
 0001
+
