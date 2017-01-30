@@ -129,3 +129,20 @@ BPM
 
 0001
 
+##
+
+##Programme du 26/01/2017
+
+Codage notes longues et laser finies par Stéven et Corentin
+
+Mathieu a avancé la gestion du menu
+
+##
+
+##Programme du 30/01/2017
+
+Fin de la lecture de la map par Stéven et Corentin et avancer sur le système de jeu
+
+Mathieu et Brendan avancent sur la gestion des fichiers de musiques etc...
+
+##
