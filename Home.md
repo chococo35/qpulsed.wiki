@@ -141,9 +141,25 @@ Mathieu a avancé la gestion du menu
 
 ##Programme du 30/01/2017
 
-Fin de la lecture de la map par Stéven et Corentin et avancer sur le système de jeu
+Présent(s) : Mathieu DUC, Corentin DUCHATELET , Stéven PICARD, Brendan JULIEN
 
-Mathieu et Brendan avancent sur la gestion des fichiers de musiques etc...
+Absent(s) : Alix Lemee
+
+###Tâches
+
+Lecture du fichier de map : Stéven, Corentin
+
+Système de score, etc. : Stéven, Corentin
+
+Gestion des fichiers de musiques  : Brendan, Mathieu
+
+###Avancée des tâches
+
+Gestion des fichiers de musiques : Réglage d'un problème de fonctionnement/Tâche à finir
+
+Lecture du fichier de map : Fini
+
+Système de score : Validation score notes simples/Tâche à finir
 
 ##
 
@@ -162,3 +178,5 @@ Calculer score, combo... : Stéven, Corentin
 Réflexion sur les Feedbacks ? : Tout le monde
 
 Analyse dossiers pour les maps : Mathieu, Brendan
+
+###Avancée des tâches
