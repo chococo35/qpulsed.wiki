@@ -151,10 +151,14 @@ Mathieu et Brendan avancent sur la gestion des fichiers de musiques etc...
 ##Programme du 06/02/2017
 
 Présent(s) : Mathieu DUC, Corentin DUCHATELET , Stéven PICARD, Brendan JULIEN
+
 Absent(s) : Alix Lemee
 
 #Tâches
 Extension GMS pour avoir un dossier accessible à l'utilisateur sur smartphone ( extension payante : 1€ ) : Tout le monde
+
 Calculer score, combo... : Stéven, Corentin
+
 Réflexion sur les Feedbacks ? : Tout le monde
+
 Analyse dossiers pour les maps : Mathieu, Brendan
