@@ -173,6 +173,8 @@ Absent(s) : Alix Lemee
 ###Tâches
 Extension GMS pour avoir un dossier accessible à l'utilisateur sur smartphone ( extension payante : 1€ ) : Tout le monde
 
+https://marketplace.yoyogames.com/assets/4257/folderpick
+
 Calculer score, combo... : Stéven, Corentin
 
 Réflexion sur les Feedbacks ? : Tout le monde
