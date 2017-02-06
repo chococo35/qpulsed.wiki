@@ -154,7 +154,7 @@ Présent(s) : Mathieu DUC, Corentin DUCHATELET , Stéven PICARD, Brendan JULIEN
 
 Absent(s) : Alix Lemee
 
-#Tâches
+###Tâches
 Extension GMS pour avoir un dossier accessible à l'utilisateur sur smartphone ( extension payante : 1€ ) : Tout le monde
 
 Calculer score, combo... : Stéven, Corentin
