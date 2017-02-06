@@ -157,7 +157,7 @@ Gestion des fichiers de musiques  : Brendan, Mathieu
 
 Gestion des fichiers de musiques : Réglage d'un problème de fonctionnement/Tâche à finir
 
-Lecture du fichier de map : Fini
+Lecture du fichier de map : Fini 👍 
 
 Système de score : Validation score notes simples/Tâche à finir
 
@@ -180,3 +180,11 @@ Réflexion sur les Feedbacks ? : Tout le monde
 Analyse dossiers pour les maps : Mathieu, Brendan
 
 ###Avancée des tâches
+
+Extension GMS :
+
+Calculer score, combo... : 
+
+Réflexion sur les Feedbacks ? : 
+
+Analyse dossiers pour les maps : 
