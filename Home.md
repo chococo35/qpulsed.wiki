@@ -190,3 +190,58 @@ Calculer score, combo... :
 Réflexion sur les Feedbacks ? : 
 
 Analyse dossiers pour les maps : 
+
+##Programme du 27/02/2017
+
+Présent(s) :
+
+Absent(s) : 
+
+###Tâches
+
+
+###Avancée des tâches
+
+##Programme du 06/03/2017
+
+Présent(s) :
+
+Absent(s) : 
+
+###Tâches
+
+
+###Avancée des tâches
+
+##Programme du 13/03/2017
+
+Présent(s) :
+
+Absent(s) : 
+
+###Tâches
+
+
+###Avancée des tâches
+
+##Programme du 20/03/2017
+
+Présent(s) :
+
+Absent(s) : 
+
+###Tâches
+
+
+###Avancée des tâches
+
+##Programme du 27/03/2017
+
+Présent(s) :
+
+Absent(s) : 
+
+###Tâches
+
+
+###Avancée des tâches
