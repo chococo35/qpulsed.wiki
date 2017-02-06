@@ -187,7 +187,7 @@ Extension GMS :
 
 Calculer score, combo... : Calcul de la précision total du joueur + des combos afin de pouvoir calculer un score ( score non calculé pour le moment )
 
-Réflexion sur les Feedbacks ? :  
+Réflexion sur les Feedbacks ? :  Reporté
 
 Analyse dossiers pour les maps : Changement de la structure du fichier en un tableau pour avoir le nom des dossiers, et le contenu des dossiers afin de créer le menu de sélection des niveaux
 
