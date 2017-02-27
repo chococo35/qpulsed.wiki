@@ -206,9 +206,15 @@ Absent(s) : Alix Lemee
 
 Avancer efficacement pour pouvoir faire une démo lors de la Journée Porte Ouverte
 
-Gestion des lasers et des combos : Stéven, Corentin
+Gestion des lasers : Stéven, Corentin
+
+Gestion des combos : 
 
 ###Avancée des tâches
+
+Gestion des lasers : 
+
+Gestion des combos : 
 
 ##Programme du 06/03/2017
 
