@@ -196,6 +196,10 @@ Analyse dossiers pour les maps : Changement de la structure du fichier en un tab
 
 Amélioration du visuel
 
+Implémentation des contrôles pour les notes longues
+
+Réflexion sur les combos
+
 ##Programme du 27/02/2017
 
 Présent(s) : Mathieu DUC, Corentin DUCHATELET , Stéven PICARD, Brendan JULIEN
