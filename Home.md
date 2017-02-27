@@ -191,14 +191,22 @@ Réflexion sur les Feedbacks ? :  Reporté
 
 Analyse dossiers pour les maps : Changement de la structure du fichier en un tableau pour avoir le nom des dossiers, et le contenu des dossiers afin de créer le menu de sélection des niveaux
 
+
+##Avancée lors des vacances
+
+Amélioration du visuel
+
 ##Programme du 27/02/2017
 
-Présent(s) :
+Présent(s) : Mathieu DUC, Corentin DUCHATELET , Stéven PICARD, Brendan JULIEN
 
-Absent(s) : 
+Absent(s) : Alix Lemee
 
 ###Tâches
 
+Avancer efficacement pour pouvoir faire une démo lors de la Journée Porte Ouverte
+
+Gestion des lasers et des combos : Stéven, Corentin
 
 ###Avancée des tâches
 
