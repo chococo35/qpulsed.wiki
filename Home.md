@@ -222,14 +222,23 @@ Gestion des combos :
 
 ##Programme du 06/03/2017
 
-Présent(s) :
+Présent(s) : la team est au complet !
 
-Absent(s) : 
+Absent(s) : alan
 
 ###Tâches
 
+Calcul du score : Corentin
+
+Menus : Mathieu
+
+Graphismes du jeu : Alix
+
+Stéven supervise le tout
 
 ###Avancée des tâches
+
+Calcul du score / combos / précision terminés.
 
 ##Programme du 13/03/2017
 
