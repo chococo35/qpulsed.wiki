@@ -242,7 +242,7 @@ Calcul du score / combos / précision terminés.
 
 ##Programme du 13/03/2017
 
-Présent(s) :
+Présent(s) : Tout le monde
 
 Absent(s) : 
 
